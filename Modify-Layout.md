@@ -7,3 +7,5 @@ Overview Panel:
 * Insert Row - Operations
 
 SAVE & DEPLOY
+
+**Note:** TODO - How to upgrade SuiteCRM after module is customized and data populated?
