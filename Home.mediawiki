@@ -1,7 +1,7 @@
 Welcome to the SuiteCRM wiki!
 
 
-## Sales Process Stages
+==Sales Process Stages==
 * Lead: When someone reaches out to you, it is a lead. Leads have requirement, interest, and made the first move. (Call, Contact form, etc.)
 * Target: Targets (aka Suspects) are unqualified prospects. You make the first move to contact the target. (lists from data.com)
 
@@ -17,7 +17,7 @@ LEAD + TARGET = Sales Pipeline
 * Contract:
 * Customer:
 
-## SuiteCRM Top Menu
+==SuiteCRM Top Menu==
 * Campaigns
 * Sales
 * Marketing
@@ -26,7 +26,7 @@ LEAD + TARGET = Sales Pipeline
 * Collaboration
 * All
 
-### Campaigns
+===Campaigns===
 
 The purpose of the campaign can be : to acquire,  retain, cross sell, stimulate usage, provide a customer service message or reinforce a brand.
 
@@ -45,14 +45,14 @@ The purpose of the campaign can be : to acquire,  retain, cross sell, stimulate 
 
 * Non-email based Campaign
 
-### Sales
+===Sales===
 
-### Marketing
+===Marketing===
 
-### Support
+===Support===
 
-### Activities
+===Activities===
 
-### Collaboration
+===Collaboration===
 
-### All
+===All===
