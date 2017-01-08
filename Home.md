@@ -17,7 +17,7 @@ LEAD + TARGET = Sales Pipeline
 * Contract:
 * Customer:
 
-## Top Menu:
+## SuiteCRM Top Menu
 * Campaigns
 * Sales
 * Marketing
