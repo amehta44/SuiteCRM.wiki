@@ -30,9 +30,15 @@ LEAD + TARGET = Sales Pipeline
 * Newsletter
 * Email
 * Non-email based Campaign
+
 ### Sales
+
 ### Marketing
+
 ### Support
+
 ### Activities
+
 ### Collaboration
+
 ### All
