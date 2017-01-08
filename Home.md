@@ -27,8 +27,22 @@ LEAD + TARGET = Sales Pipeline
 * All
 
 ### Campaigns
+
+The purpose of the campaign can be : to acquire,  retain, cross sell, stimulate usage, provide a customer service message or reinforce a brand.
+
 * Newsletter
 * Email
+
+** Email campaign full process
+
+*** Create the campaign name (& details)
+*** Create email templates
+*** Create target, suppression , test and seed lists
+*** Create and embed tracker links
+*** Build, test and execute, email campaigns
+*** Conduct campaign analysis
+
+
 * Non-email based Campaign
 
 ### Sales
