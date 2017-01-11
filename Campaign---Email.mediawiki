@@ -1,0 +1,37 @@
+= Campaign - Email =
+==Step-1==
+===Campaign Header===
+Name: * Winter 2017 Promotion Campaign
+Assigned To: Amit Mehta
+Status: * (PLANNING, Active, Inactive, Complete)
+Description: 
+===Campaign Budget===
+Optional
+
+==Step-2==
+Target Lists
+
+Create New Target:
+Name: Winter 2017 Promotion Target List
+Target List Type: (Default, SEED, Suppression List - By Domain,  Suppression List - By Email Address, Suppression List - By Id, Test)
+
+(Differ adding names to list)
+
+==Step-3==
+Email Template
+
+Select an existing template
+
+Email Template: * Event Invite Template
+
+Tracking URLs
+==Step-4==
+Marketing Email Name: * Winter 2017 Promotion Email
+Bounce Handling Account: *
+Outgoing Email Account: 
+Schedule Date & Time *
+From Name:
+Reply-to Name: 
+From Address: *
+Reply-to address:
+
